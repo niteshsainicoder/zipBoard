@@ -24,7 +24,7 @@ git clone https://github.com/niteshsainicoder/zipBoard.git
 ### 2. Change Directory
 
 ```bash
-cd zipBoard
+cd zipBoard # in which folder you clone
 ```
 
 ### 3. Run These Commands
